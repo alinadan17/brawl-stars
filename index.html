@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Brawl Stars</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h1>BRAWL STARS</h1>
+
+    <div class="card" id="card">
+      <h2 id="character-name">Шелли</h2>
+
+      <img src="images/shelly.jpg" id="shelly" class="hero" alt="Шелли" />
+      <img src="images/colt.jpg" id="colt" class="hero hidden" alt="Кольт" />
+      <img src="images/spike.jpg" id="spike" class="hero hidden" alt="Спайк" />
+
+      <button id="stats-btn">Характеристика</button>
+      <button id="inventory-btn">Инвентарь</button>
+
+      <div id="stats">
+        <p>Сила: <span id="power">12</span></p>
+        <p>Ловкость: <span id="speed">8</span></p>
+        <p>Интеллект: <span id="intelligence">7</span></p>
+      </div>
+
+      <div id="inventory" class="hidden">
+        <ul>
+          <li id="item1">Дробовик</li>
+          <li id="item2">Патроны</li>
+          <li id="item3">Гаджет «Ускоритель»</li>
+        </ul>
+      </div>
+
+      <p>Опыт: <span id="xp-count">0</span> XP</p>
+
+      <button id="task-btn">Выполнить задание</button>
+      <button id="quest-btn">Оповещение квеста</button>
+
+      <label for="character">Выбери персонажа:</label>
+
+      <select id="character">
+        <option>Шелли</option>
+        <option>Кольт</option>
+        <option>Спайк</option>
+      </select>
+    </div>
+
+    <div id="modal" class="overlay hidden">
+      <div class="modal">
+        <h2>Новый квест!</h2>
+        <p>Победи в трёх боях Brawl Stars!</p>
+        <button id="close-btn">ОК</button>
+      </div>
+    </div>
+
+    <script src="main.js"></script>
+  </body>
+</html>
